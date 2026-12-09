@@ -1,5 +1,8 @@
 # Jyotirva Astro — Digital service platform portfolio
 
+[![Reference tests](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml)
+
+
 **Status:** Product initiative. Payment and email delivery integrations require configuration and validation.
 
 ## Product goal
